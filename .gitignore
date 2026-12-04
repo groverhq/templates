@@ -138,7 +138,7 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# Keys and release files are kept in OneDrive, never in the repo
+# Keys and release files never go in the repo
 *.jks
 *.keystore
 *.p12
